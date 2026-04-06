@@ -1,0 +1,11 @@
+name: email_triage_env
+description: AI environment for handling customer support emails
+
+observation_space:
+  - email
+  - customer_sentiment
+
+action_space:
+  - category
+  - priority
+  - response  
